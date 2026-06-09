@@ -1,0 +1,4 @@
+pandas-Data Manipulation
+numpy-Numerical Caclculations
+matplotlib-Graphs
+seaborn-Data Visualization
